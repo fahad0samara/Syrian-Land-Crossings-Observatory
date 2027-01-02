@@ -203,6 +203,13 @@ dl.defs dd{margin:1px 0 0}
 .sources li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 10px;margin:12px 0;overflow-wrap:anywhere}
 .sources .src-no{font-family:"Noto Kufi Arabic","Segoe UI",sans-serif;font-weight:800;color:var(--accent)}
 .sources .src-domain{display:block;margin-top:2px}
+.witness{border:2px solid var(--ink);padding:6px 22px 14px;margin:26px 0}
+.wit-value{background:var(--panel)}
+.wit-people{background:#fff;border-style:dashed}
+.wit-aid{background:#eceae2;color:var(--muted)}
+.wit-aid h3,.wit-aid .wit-tag{color:var(--ink)}
+.wit-tag{font-family:"Noto Kufi Arabic","Segoe UI",sans-serif;font-weight:800;font-size:14px;color:var(--accent);margin:14px 0 0}
+.witness h3{margin-top:6px}
 footer{padding:28px 0 52px;font-size:15px;color:var(--muted);border-top:3px solid var(--ink);margin-top:12px}
 footer p{max-width:62em;text-wrap:pretty}
 footer a[href="docs/methodology.md"]{white-space:nowrap}
@@ -284,18 +291,19 @@ footer a[href="docs/methodology.md"]{white-space:nowrap}
     <a href="#passengers">2 · المسافرون</a>
     <a href="#freight">3 · الشاحنات والأطنان</a>
     <a href="#crossings">4 · معبراً معبراً</a>
-    <a href="#gaps">5 · ما لا نعرفه</a>
-    <a href="#defs">6 · التعريفات</a>
-    <a href="#sources">7 · المصادر</a>
+    <a href="#witnesses">5 · شهود من برا الهيئة</a>
+    <a href="#gaps">6 · ما لا نعرفه</a>
+    <a href="#defs">7 · التعريفات</a>
+    <a href="#sources">8 · المصادر</a>
   </nav>
   <div class="intro">
     <div>
       <h1>المعابر،<br>بأرقامها المنشورة</h1>
-      <p class="lede">هون في ثلاث لوحات ما بينخلطوا ببعض: ناس عم تعبر، وشاحنات وأطنان، وترانزيت. ما جمعناهم برقم واحد. أغلب الأرقام معها فترتها ورابط مصدرها، والرقم اللي ما لقينا له رابط أصلي كتبنا هالشي جنبه.</p>
+      <p class="lede">هون في ثلاث لوحات ما بينخلطوا ببعض: ناس عم تعبر، وشاحنات وأطنان، وترانزيت. ما جمعناهم برقم واحد. وبقسم لحاله في شهود من برا الهيئة، كل واحد بتعريفه: قيمة بضائع، وحركات ناس مرصودة، وشاحنات مساعدات أممية خلصت عملياتها. أغلب الأرقام معها فترتها ورابط مصدرها، والرقم اللي ما لقينا له رابط أصلي كتبنا هالشي جنبه.</p>
     </div>
     <div class="scope">
       <p>اللي عم نرصده هو العبور النظامي المسجل عند المنفذ، بس. العبور غير النظامي ما بيبين هون. وما في نسبة نمو، لأن المنشور أرقام متقطعة كل فترة، مو سلسلة شهر ورا شهر.</p>
-      <p class="meta"><b>من وين الأرقام؟</b> من الهيئة العامة للمنافذ والجمارك وتصريحاتها لسانا. أغلب الروابط اللي عنا نقل عن الهيئة، مو النص الأصلي نفسه<br><b>التحديث:</b> كل ما طلع رقم رسمي جديد منضيفه.</p>
+      <p class="meta"><b>من وين الأرقام؟</b> أرقام المعابر من الهيئة العامة للمنافذ والجمارك وتصريحاتها لسانا، وأغلب روابطها نقل عن الهيئة مو النص الأصلي نفسه. والشهود بالقسم 5 من مصادرهم الأصلية، كل واحد بترخيصه مكتوب جنبه<br><b>التحديث:</b> كل ما طلع رقم رسمي جديد منضيفه.</p>
     </div>
   </div>
 </header>
@@ -442,7 +450,7 @@ footer a[href="docs/methodology.md"]{white-space:nowrap}
       </tr>
       <tr data-quality="none" class="nodata">
         <td>سلسلة شهرية بتعريف ثابت</td><td>أي شهر</td><td>—</td>
-        <td>ما في بيانات منشورة. ما رح نحوّل هالشغل لمؤشر شهري إلا إذا صار في نشر شهري منتظم بتعريف ثابت تلات شهور ورا بعض على الأقل، أو انحسمت مشكلتي مرآة جابر/نصيب وأطنان التصدير بالقسم 5 بأرقام أوضح</td>
+        <td>ما في بيانات منشورة. ما رح نحوّل هالشغل لمؤشر شهري إلا إذا صار في نشر شهري منتظم بتعريف ثابت تلات شهور ورا بعض على الأقل، أو انحسمت مشكلتي مرآة جابر/نصيب وأطنان التصدير بالقسم 6 بأرقام أوضح</td>
         <td><span class="q none">ما في بيانات منشورة</span></td><td>—</td>
       </tr>
     </tbody>
@@ -526,7 +534,7 @@ footer a[href="docs/methodology.md"]{white-space:nowrap}
       <div class="bar-row"><span>تركيا</span><div class="bar-track"><div class="bar-fill" style="width:82%"></div></div><span class="bar-val">نحو <span class="num">2.013</span> مليون · نحو <span class="num">28.5%</span> (مشتقة)</span></div>
       <div class="bar-row"><span>العراق</span><div class="bar-track"><div class="bar-fill" style="width:16%"></div></div><span class="bar-val">نحو <span class="num">0.386</span> مليون · نحو <span class="num">5.5%</span> (مشتقة)</span></div>
     </div>
-    <figcaption>حصص الحدود بكانون الثاني – حزيران 2026، من مجموع بري نحو <span class="num">7.069</span> مليون حركة<sup class="src"><a href="https://www.facebook.com/reel/1337248288395556/">[3]</a></sup>. المجموع <span class="num">100%</span>؛ والحصص حسبناها من أرقام مدوَّرة مجموعها بيطابق المجموع المنشور. حصص 2025 وحصص نصف 2026 الأول مختلفين بالفترة وبالمقام وبالتغطية، فبالمنشور اللي عنا ما منقدر نفصل أثر التغطية عن أثر الطلب، وما منسمي الفرق تحول مقاس. ومطابقة مجموع حدود النصف الأول لمجموعه هي مطابقة أرقام مدوَّرة، مو دليل دقة. أحداث الفتح والتسكير مذكورة بالقسم 5 بلا روابط أصلية منشورة هون، وهي فجوة توثيق ما منخبيها.</figcaption>
+    <figcaption>حصص الحدود بكانون الثاني – حزيران 2026، من مجموع بري نحو <span class="num">7.069</span> مليون حركة<sup class="src"><a href="https://www.facebook.com/reel/1337248288395556/">[3]</a></sup>. المجموع <span class="num">100%</span>؛ والحصص حسبناها من أرقام مدوَّرة مجموعها بيطابق المجموع المنشور. حصص 2025 وحصص نصف 2026 الأول مختلفين بالفترة وبالمقام وبالتغطية، فبالمنشور اللي عنا ما منقدر نفصل أثر التغطية عن أثر الطلب، وما منسمي الفرق تحول مقاس. ومطابقة مجموع حدود النصف الأول لمجموعه هي مطابقة أرقام مدوَّرة، مو دليل دقة. أحداث الفتح والتسكير مذكورة بالقسم 6 بلا روابط أصلية منشورة هون، وهي فجوة توثيق ما منخبيها.</figcaption>
   </figure>
 
   <div class="note">
@@ -563,9 +571,9 @@ footer a[href="docs/methodology.md"]{white-space:nowrap}
   <div class="measure">
     <div><b>شو عم نقيس؟</b>شاحنات وأطنان استيراد وتصدير وترانزيت، متل ما نُشرت، وكل وحدة بعمودها.</div>
     <div><b>وشو ما عم نقيس؟</b>قيمة التجارة. الأطنان وزن مُعلن، ما بيطلع منه عجز بالدولار، ولا نسبة أطنان لكل شاحنة.</div>
-    <div><b>وين المشكلة؟</b>فحصين ما بيمرقوا: أطنان التصدير لكل شاحنة، ومرآة الأردن. تنيناتهم بالقسم 5.</div>
+    <div><b>وين المشكلة؟</b>فحصين ما بيمرقوا: أطنان التصدير لكل شاحنة، ومرآة الأردن. تنيناتهم بالقسم 6.</div>
   </div>
-  <p>«شاحنة استيراد» و«شاحنة تصدير» تصنيف جمركي، مو بالضرورة اتجاه الشاحنة على الأرض، ولا بيعني إنها محمّلة. الشاحنات الفاضية والمناولة البينية عند حدود تركيا مو مفصولين بالمنشور. وعرضنا الشاحنات والأطنان منفصلين، بلا نسبة بيناتهم، للسبب المكتوب بالقسم 5.</p>
+  <p>«شاحنة استيراد» و«شاحنة تصدير» تصنيف جمركي، مو بالضرورة اتجاه الشاحنة على الأرض، ولا بيعني إنها محمّلة. الشاحنات الفاضية والمناولة البينية عند حدود تركيا مو مفصولين بالمنشور. وعرضنا الشاحنات والأطنان منفصلين، بلا نسبة بيناتهم، للسبب المكتوب بالقسم 6.</p>
   <div class="table-scroll">
   <table>
     <caption>شاحنات وأطنان الاستيراد والتصدير، حسب كل مرة نُشرت</caption>
@@ -703,8 +711,98 @@ footer a[href="docs/methodology.md"]{white-space:nowrap}
   </div>
 </section>
 
+<section id="witnesses">
+  <div class="sec-head"><div class="no" aria-hidden="true">5</div><h2 class="big">شهود من برا الهيئة، كل واحد بتعريفه</h2></div>
+  <div class="sec-body">
+  <p>أرقام الهيئة فوق ما إلها شاهد ثانٍ بنفس التعريف: ما في مصدر تاني بيعدّ شاحنات ومسافرين لكل معبر بفترة موحدة. اللي لقيناه فعلياً تلات شهود جزئيين، وكل واحد بيقيس شي مختلف: قيمة بضائع، وحركات ناس داخلة من لبنان، وشاحنات مساعدات أممية خلصت عملياتها. حطينا كل واحد بلوحة لحالها، بتعريفها وفترتها وترخيصها مكتوبين جنبها، وما جمعناهم ببعض ولا قارنّاهم برقم الهيئة كأنه نفس الشي. وما في هون رقم عنواني ولا نسبة نمو ولا مؤشر مركّب.</p>
+
+  <div class="witness wit-value">
+  <p class="wit-tag">لوحة أ · قيمة بضائع — مو حركة، ومو شاحنات</p>
+  <h3>الأردن: شو باع لسوريا وشو اشترى منها، بالقيمة</h3>
+  <p>دائرة الإحصاءات العامة الأردنية بتنشر كل شهر بيان تجارة خارجية. بيانها الصادر بـ2 تشرين الثاني 2026 عن أول تمان شهور من 2026 فيه صف سوريا بالجدول نفسه اللي فيه السعودية والعراق والصين والاتحاد الأوروبي، والأرقام موسومة بالمصدر إنها أولية قابلة للمراجعة<sup class="src"><a href="https://dosweb.dos.gov.jo/DataBank/News/External_trade/2026/EXT_Nov_en.pdf">[11]</a></sup>. الصادرات هون وطنية أردنية بس، يعني إعادة التصدير مو داخلة فيها، وما في تفصيل حسب معبر: القيمة للدولة كلها، وما منحوّلها لعدد شاحنات.</p>
+  <div class="table-scroll">
+  <table>
+    <caption>قيمة تجارة الأردن مع سوريا، أول 8 شهور من 2026 <span class="cap-note">— أرقام أولية متل ما وسمها المصدر</span></caption>
+    <thead><tr><th scope="col">السجل</th><th scope="col">القيمة</th><th scope="col">الفترة</th><th scope="col">التعريف والوحدة</th><th scope="col">المصدر والترخيص</th></tr></thead>
+    <tbody>
+      <tr><td>صادرات وطنية أردنية إلى سوريا</td><td class="n" data-label="القيمة"><span class="num">196</span> مليون دينار</td><td data-label="الفترة">كانون الثاني – آب 2026</td><td data-label="التعريف والوحدة">قيمة بضائع وطنية المنشأ، بلا إعادة تصدير، بمليون دينار أردني</td><td data-label="المصدر والترخيص">دائرة الإحصاءات العامة الأردنية، بيان 2 تشرين الثاني 2026<sup class="src"><a href="https://dosweb.dos.gov.jo/DataBank/News/External_trade/2026/EXT_Nov_en.pdf">[11]</a></sup>؛ سياسة نشرها بتسمح بالنسخ والتوزيع والاشتقاق مجاناً مع نسبة المصدر إلها<sup class="src"><a href="https://dosweb.dos.gov.jo/DataBank/Policy/Policy_en.pdf">[12]</a></sup></td></tr>
+      <tr><td>واردات أردنية من سوريا</td><td class="n" data-label="القيمة"><span class="num">35</span> مليون دينار</td><td data-label="الفترة">كانون الثاني – آب 2026</td><td data-label="التعريف والوحدة">قيمة بضائع مستوردة من سوريا، بمليون دينار أردني</td><td data-label="المصدر والترخيص">نفس البيان ونفس سياسة النشر، والأرقام أولية<sup class="src"><a href="https://dosweb.dos.gov.jo/DataBank/News/External_trade/2026/EXT_Nov_en.pdf">[11]</a></sup></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="small">تنبيه من المصدر نفسه: عنوان قسم داخل البيان بيقول «تموز 2026» بينما النص اللي تحته عن آب 2026. هاد خطأ عنوان بالبيان الأصلي؛ ذكرناه متل ما هو وما صلحناه بصمت. وسياسة النشر الأردنية صيغت بإرشاد تراخيص المشاع الإبداعي بلا ما تسمي نسخة بعينها، فما منسميها <bdi dir="ltr">CC BY</bdi>.</p>
+
+  <h3>الجيران الأربعة بسنة 2024، من قاعدة الأمم المتحدة</h3>
+  <p>قاعدة <bdi dir="ltr">UN Comtrade</bdi> بتجمع شو كل دولة بتبلّغ عنه من تجارتها. الجدول تحت هو كل اللي بلّغ عنه الجيران الأربعة عن سوريا بسنة 2024، متل ما رجع من واجهة المعاينة المجانية بلا مفتاح<sup class="src"><a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=792,422,368,400&amp;period=2024&amp;partnerCode=760&amp;cmdCode=TOTAL&amp;flowCode=X,M">[13]</a></sup>. انتبه لتلات شغلات قبل أي قراءة: القيمة لكل وسائل النقل مجمعة، فما فيها بري لحاله ولا معبر بعينه؛ والصادرات مقيّمة غالباً <bdi dir="ltr">FOB</bdi> عند حدود المصدِّر والواردات <bdi dir="ltr">CIF</bdi> مع الشحن والتأمين، فما منحسب نسبة مرآة بين طرفين ولا منحسم فرق بيناتهم؛ وغياب دولة عن سنة معينة يعني لسا ما بلّغت، مو إن تجارتها صفر.</p>
+  <div class="table-scroll">
+  <table>
+    <caption>قيمة بضائع الجيران مع سوريا، 2024 <span class="cap-note">— جدول صغير منسوب لـ<bdi dir="ltr">UN Comtrade</bdi>، مو إعادة نشر للقاعدة</span></caption>
+    <thead><tr><th scope="col">الدولة المُبلِّغة</th><th scope="col">الاتجاه</th><th scope="col">القيمة</th><th scope="col">الفترة والتقييم</th><th scope="col">التعريف والوحدة</th></tr></thead>
+    <tbody>
+      <tr><td>تركيا</td><td data-label="الاتجاه">صادرات إلى سوريا</td><td class="n" data-label="القيمة"><span class="num">2,182,786,575</span> دولار</td><td data-label="الفترة والتقييم">2024 · <bdi dir="ltr">FOB</bdi></td><td data-label="التعريف والوحدة">قيمة بضائع، كل وسائل النقل مجمعة، بالدولار</td></tr>
+      <tr><td>تركيا</td><td data-label="الاتجاه">واردات من سوريا</td><td class="n" data-label="القيمة"><span class="num">437,570,124</span> دولار</td><td data-label="الفترة والتقييم">2024 · <bdi dir="ltr">CIF</bdi></td><td data-label="التعريف والوحدة">قيمة بضائع، كل وسائل النقل مجمعة، بالدولار</td></tr>
+      <tr><td>لبنان</td><td data-label="الاتجاه">صادرات إلى سوريا</td><td class="n" data-label="القيمة"><span class="num">101,350,527</span> دولار</td><td data-label="الفترة والتقييم">2024 · <bdi dir="ltr">FOB</bdi></td><td data-label="التعريف والوحدة">قيمة بضائع، كل وسائل النقل مجمعة، بالدولار</td></tr>
+      <tr><td>لبنان</td><td data-label="الاتجاه">واردات من سوريا</td><td class="n" data-label="القيمة"><span class="num">133,694,481</span> دولار</td><td data-label="الفترة والتقييم">2024 · <bdi dir="ltr">CIF</bdi></td><td data-label="التعريف والوحدة">قيمة بضائع، كل وسائل النقل مجمعة، بالدولار</td></tr>
+      <tr><td>العراق</td><td data-label="الاتجاه">صادرات إلى سوريا</td><td class="n" data-label="القيمة"><span class="num">16,942,583</span> دولار</td><td data-label="الفترة والتقييم">2024 · <bdi dir="ltr">FOB</bdi></td><td data-label="التعريف والوحدة">قيمة بضائع، كل وسائل النقل مجمعة، بالدولار</td></tr>
+      <tr><td>العراق</td><td data-label="الاتجاه">واردات من سوريا</td><td class="n" data-label="القيمة"><span class="num">106,659,044</span> دولار</td><td data-label="الفترة والتقييم">2024 · <bdi dir="ltr">CIF</bdi></td><td data-label="التعريف والوحدة">قيمة بضائع، كل وسائل النقل مجمعة، بالدولار</td></tr>
+      <tr><td>الأردن</td><td data-label="الاتجاه">صادرات إلى سوريا</td><td class="n" data-label="القيمة"><span class="num">107,591,576</span> دولار</td><td data-label="الفترة والتقييم">2024 · <bdi dir="ltr">FOB</bdi></td><td data-label="التعريف والوحدة">قيمة بضائع، كل وسائل النقل مجمعة، بالدولار؛ مدوَّرة لأقرب دولار من قيمة المصدر</td></tr>
+      <tr><td>الأردن</td><td data-label="الاتجاه">واردات من سوريا</td><td class="n" data-label="القيمة"><span class="num">85,690,019</span> دولار</td><td data-label="الفترة والتقييم">2024 · <bdi dir="ltr">CIF</bdi></td><td data-label="التعريف والوحدة">قيمة بضائع، كل وسائل النقل مجمعة، بالدولار؛ مدوَّرة لأقرب دولار من قيمة المصدر</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="small">المصدر والترخيص: <bdi dir="ltr">UN Comtrade</bdi>. شروطها بتمنع إعادة توزيع بياناتها متل ما هي بلا إذن، وبتسمح بنشر كميات محدودة بجداول قليلة منسوبة على منصات رقمية بلا رسم ولا إذن؛ هاد الجدول ضمن هالحد، وما مننشر قاعدة خام ولا واجهة توزيع. والقيمتين الأردنيتين بالأصل فيهما كسور دولار، دوّرناهما لأقرب دولار وكتبنا هالشي بمحله.</p>
+  </div>
+
+  <div class="witness wit-people">
+  <p class="wit-tag">لوحة ب · حركات أشخاص مرصودة — اقتباس منسوب بس</p>
+  <h3>من لبنان إلى سوريا، متل ما رصدتها المنظمة الدولية للهجرة</h3>
+  <p>هالأرقام مقتبسة من جولة وحدة من رصد تدفق المنظمة الدولية للهجرة عند تلات نقاط دخول من لبنان، وبرابطها، لأن ترخيص منتجاتها <bdi dir="ltr">CC BY-NC-ND 3.0 IGO</bdi> بيمنع الاشتقاق: منقتبس ومنربط، وما منبني سلسلة مشتقة ولا منطرح جولة من جولة. الرصد بيغطي الداخلة إلى سوريا بس، رسمي وغير رسمي، وما بيعدّ الخارجة منها<sup class="src"><a href="https://staging.daleel-madani.org/sites/default/files/mg/inline/dtm_syria_emergency_mobility_tracking_fmr_apr20.pdf">[14]</a></sup>.</p>
+  <div class="table-scroll">
+  <table>
+    <caption>حركات داخلة إلى سوريا من لبنان، 2 آذار – 20 نيسان 2026 <span class="cap-note">— الجولة 7، جدول 1 بالمصدر</span></caption>
+    <thead><tr><th scope="col">نقطة الدخول</th><th scope="col">سوريون</th><th scope="col">لبنانيون</th><th scope="col">المجموع متل ما نشره المصدر</th><th scope="col">الفترة والتعريف والوحدة</th></tr></thead>
+    <tbody>
+      <tr><td>جديدة يابوس</td><td class="n" data-label="سوريون"><span class="num">148,527</span></td><td class="n" data-label="لبنانيون"><span class="num">2,000</span></td><td class="n" data-label="المجموع"><span class="num">150,527</span></td><td data-label="الفترة والتعريف والوحدة">2 آذار – 20 نيسان 2026 · حركات أشخاص داخلة مرصودة عند نقطة الدخول، بالحركة مو بالشخص المستقر</td></tr>
+      <tr><td>جوسيه</td><td class="n" data-label="سوريون"><span class="num">79,350</span></td><td class="n" data-label="لبنانيون"><span class="num">8,950</span></td><td class="n" data-label="المجموع"><span class="num">88,300</span></td><td data-label="الفترة والتعريف والوحدة">نفس الفترة ونفس التعريف</td></tr>
+      <tr><td>العريضة</td><td class="n" data-label="سوريون"><span class="num">9,411</span></td><td data-label="لبنانيون">خلية فارغة بالمصدر</td><td class="n" data-label="المجموع"><span class="num">9,411</span></td><td data-label="الفترة والتعريف والوحدة">نفس الفترة ونفس التعريف؛ والعريضة كانت للمشاة بس وقتها</td></tr>
+      <tr><td>التلات نقاط سوا</td><td class="n" data-label="سوريون"><span class="num">237,288</span></td><td class="n" data-label="لبنانيون"><span class="num">10,950</span></td><td class="n" data-label="المجموع"><span class="num">248,238</span></td><td data-label="الفترة والتعريف والوحدة">مجموع المصدر نفسه، مو جمع من عندنا</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="note">
+    <p class="t">تحذير المصدر نفسه، حرفياً</p>
+    <p lang="en" dir="ltr">“data collected at FMPs should be understood only as indicative observations. They represent only part of the total flows and is not exhaustive of all crossings and roads”</p>
+    <p>يعني: ملاحظات استرشادية، وجزء من التدفق الكلي، ومو شاملة لكل المعابر والطرق. والمعلومات من مخبرين رئيسيين ممكن تنحاز. ونفس الجولة فيها رقم تاني مختلف التعريف: <span class="num">150,899</span> فرد وُصلوا لمجتمعات الاستقبال بنفس الفترة. هاد مو رقم معابر، وما بينخلط مع <span class="num">248,238</span> ولا بينطرح منه.</p>
+  </div>
+  <p class="small">الاستشهاد المطلوب بالمصدر حرفياً: <span lang="en" dir="ltr">“International Organization for Migration (IOM), 20 April 2026. Emergency Mobility Tracking and Cross Border Monitoring Situation Update. Round 7, IOM, Syria.”</span> والترخيص <bdi dir="ltr">CC BY-NC-ND 3.0 IGO</bdi> كما بملف <bdi dir="ltr">DTM</bdi> الأساسي لسوريا، فهاللوحة اقتباس وربط بس، وأرقامها مو داخلة بملف بياناتنا. وإذا تغيّر عدد نقاط الدخول بجولات لاحقة، المقارنة المباشرة بين الجولات بتنكسر، ومشان هيك ما منطرح جولة من جولة أبداً.</p>
+  </div>
+
+  <div class="witness wit-aid">
+  <p class="wit-tag">لوحة ج · شاحنات مساعدات أممية — سياق تاريخي مغلق</p>
+  <h3>شاحنات الأمم المتحدة عبر الحدود، 2014–2025، وخلصت</h3>
+  <p>هاي مو شاحنات تجارية ومو سلسلة جارية: عمليات النقل عبر الحدود تبع الأمم المتحدة انتهت بـ31 كانون الأول 2025، والأرقام تحت من صفحة مكتب تنسيق الشؤون الإنسانية على <bdi dir="ltr">ReliefWeb</bdi> المنشورة بـ30 نيسان 2026، مقتبسة ومنسوبة وبرابطها، لأن ما ثبت عنا نص ترخيص خاص بالوثيقة<sup class="src"><a href="https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-united-nations-cross-border-transshipments-2014-2025-factsheet">[15]</a></sup>. ما فيها تفصيل حسب معبر بالملخص المنشور، وما منقارنها بشاحنات الهيئة التجارية.</p>
+  <div class="table-scroll">
+  <table>
+    <caption>شاحنات مساعدات أممية دخلت سوريا عبر الحدود <span class="cap-note">— سلسلة مغلقة، انتهت عملياتها آخر 2025</span></caption>
+    <thead><tr><th scope="col">السجل</th><th scope="col">القيمة</th><th scope="col">الفترة</th><th scope="col">التعريف والوحدة</th><th scope="col">المصدر والترخيص</th></tr></thead>
+    <tbody>
+      <tr><td>كل العمليات</td><td class="n" data-label="القيمة"><span class="num">65,079</span> شاحنة</td><td data-label="الفترة">تموز 2014 – نهاية 2025</td><td data-label="التعريف والوحدة">شاحنات مساعدات إنسانية أممية عبرت إلى سوريا، بالشاحنة</td><td data-label="المصدر والترخيص">مكتب تنسيق الشؤون الإنسانية عبر <bdi dir="ltr">ReliefWeb</bdi>، 30 نيسان 2026؛ اقتباس منسوب وربط بس، ترخيص الوثيقة مو مثبت عنا<sup class="src"><a href="https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-united-nations-cross-border-transshipments-2014-2025-factsheet">[15]</a></sup></td></tr>
+      <tr><td>بقرار مجلس الأمن 2165</td><td class="n" data-label="القيمة"><span class="num">58,955</span> شاحنة</td><td data-label="الفترة">آب 2014 – تموز 2023</td><td data-label="التعريف والوحدة">نفس التعريف، بمرحلة قرار مجلس الأمن</td><td data-label="المصدر والترخيص">نفس المصدر ونفس الاقتباس</td></tr>
+      <tr><td>باتفاقات موافقة بعدها</td><td class="n" data-label="القيمة"><span class="num">6,124</span> شاحنة</td><td data-label="الفترة">بعد تموز 2023 – نهاية 2025</td><td data-label="التعريف والوحدة">نفس التعريف، بمرحلة اتفاقات الموافقة مع السلطات السورية</td><td data-label="المصدر والترخيص">نفس المصدر ونفس الاقتباس</td></tr>
+      <tr><td>سنة 2025</td><td class="n" data-label="القيمة"><span class="num">3,465</span> شاحنة · <span class="num">79,309</span> طن متري</td><td data-label="الفترة">2025</td><td data-label="التعريف والوحدة">شاحنات مساعدات وأطنانها، وحدتين منفصلتين ما منقسم وحدة على التانية</td><td data-label="المصدر والترخيص">نفس المصدر ونفس الاقتباس</td></tr>
+      <tr><td>سنة 2024</td><td class="n" data-label="القيمة"><span class="num">807</span> شاحنات</td><td data-label="الفترة">2024</td><td data-label="التعريف والوحدة">نفس التعريف؛ معروضة كرقم فترة، وما منسمي الفرق بين السنتين نمو</td><td data-label="المصدر والترخيص">نفس المصدر ونفس الاقتباس</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="small">أغلب هالشاحنات دخلت عبر تركيا حسب المصدر، وتوزيعها على الوكالات مذكور بصفحته. وبما إن العمليات انتهت، هاللوحة ما رح تتحدث بسلسلة جديدة؛ بتضل سياق تاريخي موسوم بتاريخ إغلاقه.</p>
+  </div>
+
+  <p>شو ما منعمل بهالشهود أبداً: ما منجمع عبر تعريفات أو فترات مختلفة، ولا منحوّل قيمة بضائع لشاحنات، ولا منحسب نسبة مرآة بين <bdi dir="ltr">FOB</bdi> و<bdi dir="ltr">CIF</bdi>، ولا منطرح جولة رصد من جولة، ولا منقدّم أي واحد منهم كتحقق من أرقام الهيئة. وفجوة مرآة جابر/نصيب بتضل مو محسومة متل ما هي بالقسم اللي بعد هاد.</p>
+  </div>
+</section>
+
 <section id="gaps">
-  <div class="sec-head"><div class="no" aria-hidden="true">5</div><h2 class="big">اللي ما منعرفه، بصراحة</h2></div>
+  <div class="sec-head"><div class="no" aria-hidden="true">6</div><h2 class="big">اللي ما منعرفه، بصراحة</h2></div>
   <div class="sec-body">
   <p>هالقسم مو ملحق. كل فجوة فيه هي سبب مباشر ليش ما في رقم عنواني ولا نسبة نمو بالصفحة.</p>
 
@@ -733,6 +831,7 @@ footer a[href="docs/methodology.md"]{white-space:nowrap}
       <tr><td>برا الرسمي ما بينشاف</td><td>العبور غير النظامي والتهريب ما بيدخلوا بالعدّ</td><td>المرصد بيقيس الحركة النظامية المسجلة بس، واسمه على هالأساس</td></tr>
       <tr><td>السواقين بينحسبوا مرتين</td><td>سواق الصهريج حركة مسافر وحركة شاحنة سوا، وبلا فصل منشور</td><td>ما منجمع مؤشر المسافرين ومؤشر الشاحنات</td></tr>
       <tr><td>ما في سياسة مراجعات</td><td>تصحيحات لاحقة للأرقام المنشورة وتوثيقها</td><td>الأرقام مننقلها «حسب مصدرها متل ما نُشرت بتاريخها»، ومنحتفظ بالنسخ القديمة عند أي تصحيح</td></tr>
+      <tr><td>الشهود جزئيون</td><td>شاهد ثانٍ بنفس تعريف الهيئة: شاحنات ومسافرون لكل معبر بفترة موحدة</td><td>شهود القسم 5 كل واحد بتعريف مختلف، فما بيتحقق فيهم رقم الهيئة ولا بينجمعوا معه</td></tr>
       <tr><td>أرشفة المصدر</td><td>لقطات شاشة محفوظة لمنشورات التواصل اللي ممكن تنحذف</td><td>الروابط لحالها ما بتكفي أرشيف؛ والأرشفة لسا مهمة مفتوحة</td></tr>
     </tbody>
   </table>
@@ -742,7 +841,7 @@ footer a[href="docs/methodology.md"]{white-space:nowrap}
 </section>
 
 <section id="defs">
-  <div class="sec-head"><div class="no" aria-hidden="true">6</div><h2 class="big">كلمات منستعملها بمعنى واحد</h2></div>
+  <div class="sec-head"><div class="no" aria-hidden="true">7</div><h2 class="big">كلمات منستعملها بمعنى واحد</h2></div>
   <div class="sec-body">
   <dl class="defs">
     <dt>حركة عبور</dt>
@@ -761,6 +860,12 @@ footer a[href="docs/methodology.md"]{white-space:nowrap}
     <dd>حزمة أرقام رسمية منشورة مرة وحدة، بفترتها وتاريخ نشرها ورابط مصدرها وجودة أرقامها، قد ما توفر. هي وحدة الشغل بهالمرصد كله، واللي ناقص منها بينكتب ناقص.</dd>
     <dt>دقيق متل ما نُشر / مدوَّر</dt>
     <dd>«دقيق متل ما نُشر» يعني الرقم ورد بصياغة غير مدوَّرة؛ ما بيعني إننا تحققنا منه لحالنا، فالأرقام هون مُبلَّغة رسمياً متل ما نُقلت، مو متحقق منها. و«مدوَّر» رقم تقريبي بصياغته المنشورة، ومنحسب منه الحصص والمعدلات بحذر ومنكتب إنها محسوبة.</dd>
+    <dt>قيمة بضائع</dt>
+    <dd>قيمة البضاعة بالدينار أو الدولار متل ما بلّغت عنها الدولة المُبلِّغة. مو شاحنات، ومو أطنان، وما بتتحول لعدد شاحنات. الصادرات غالباً مقيّمة <bdi dir="ltr">FOB</bdi> عند حدود المصدِّر، والواردات <bdi dir="ltr">CIF</bdi> مع الشحن والتأمين، فالفرق بين مرآتين مو تهريب ولا خطأ لحاله.</dd>
+    <dt>حركات داخلة مرصودة</dt>
+    <dd>عدّ رصد تدفق عند نقاط دخول بعينها، للداخلة بس. ملاحظات استرشادية حسب مصدرها، وجزء من التدفق الكلي، ومو عدّ حدود شامل ولا عودة مستقرة.</dd>
+    <dt>شاحنة مساعدات أممية</dt>
+    <dd>شاحنة نقل عبر حدود بعمليات الأمم المتحدة الإنسانية، اللي انتهت آخر 2025. مو شاحنة تجارية، وما بتنقارن بشاحنات الاستيراد والتصدير.</dd>
     <dt>معدل يومي</dt>
     <dd>مجموع منشور مقسوم على أيام فترته، مع كتابة موسمية الفترة جنبه. ما بينقرأ نمو.</dd>
   </dl>
@@ -768,7 +873,7 @@ footer a[href="docs/methodology.md"]{white-space:nowrap}
 </section>
 
 <section id="sources">
-  <div class="sec-head"><div class="no" aria-hidden="true">7</div><h2 class="big">المصادر، وشو تغيّر بالصفحة</h2></div>
+  <div class="sec-head"><div class="no" aria-hidden="true">8</div><h2 class="big">المصادر، وشو تغيّر بالصفحة</h2></div>
   <div class="sec-body">
   <p>أغلب أرقام الصفحة مربوطة بواحد من هالروابط، وبفترتها مكتوبة بمحلها. والأرقام اللي كاتبين جنبها إن ما إلها صف بملف البيانات أو ما إلها رابط أصلي مرفق، هي فجوات توثيق معلنة وما استعملناها بحساب. وإذا طلع تصحيح رسمي بعدين، منسجله هون بتاريخه ومنحتفظ بالنسخة القديمة — التصحيح ظاهر، مو صامت.</p>
   <ol class="sources">
@@ -783,6 +888,11 @@ footer a[href="docs/methodology.md"]{white-space:nowrap}
     <li><span class="src-no">[8]</span><span>معابر تركيا والترانزيت، نقل بالإنجليزية، نُشر 27 آب 2026، لحد آب 2026:<span class="src-domain"><a href="https://sp-today.com/en/news/syria-turkey-transit-trucks-surge-crossings-august-2026" rel="noopener"><bdi dir="ltr">sp-today.com</bdi></a></span></span></li>
     <li><span class="src-no">[9]</span><span>مفوضية اللاجئين، بيان 8 كانون الأول 2026: نحو 1.86 مليون لاجئ رجعوا من برا ونحو 2.11 مليون نازح داخلي رجعوا، من 8 كانون الأول 2024، وبلا توزيع حسب بلد المصدر:<span class="src-domain"><a href="https://www.unhcr.org/us/news/press-releases/unhcr-calls-sustained-support-nearly-4-million-syrians-return-home-two-years" rel="noopener"><bdi dir="ltr">unhcr.org</bdi></a></span></span></li>
     <li><span class="src-no">[10]</span><span>سيمالكا–فيشخابور، مصدر ثانوي لأحداث التغطية بس (دخول منظومة الهيئة نيسان 2026، منفذ رسمي 12 تموز 2026، توقف الجسر من منتصف آذار لـ14 حزيران 2026)، مو لأي رقم حركة؛ دليل ثانوي نُشر 26 تشرين الثاني 2026 وحُدّث 9 كانون الأول 2026:<span class="src-domain"><a href="https://comesyria.com/ar/maalumat/maabar-simalka-fishkhabur" rel="noopener"><bdi dir="ltr">comesyria.com</bdi></a></span></span></li>
+      <li><span class="src-no">[11]</span><span>دائرة الإحصاءات العامة الأردنية، بيان التجارة الخارجية الصادر 2 تشرين الثاني 2026 عن أول 8 شهور من 2026؛ صف سوريا: صادرات وطنية 196 مليون دينار وواردات 35 مليون دينار، أرقام أولية، وعنوان قسم داخلي بيقول تموز بينما النص عن آب:<span class="src-domain"><a href="https://dosweb.dos.gov.jo/DataBank/News/External_trade/2026/EXT_Nov_en.pdf" rel="noopener"><bdi dir="ltr">dosweb.dos.gov.jo</bdi></a></span></span></li>
+    <li><span class="src-no">[12]</span><span>سياسة نشر دائرة الإحصاءات العامة الأردنية: حق استعمال البيانات عالمياً ومجاناً وبشكل لا رجعة فيه، نسخاً وتوزيعاً واشتقاقاً، مع نسبة المصدر للدائرة؛ صيغت بإرشاد المشاع الإبداعي بلا تسمية نسخة بعينها:<span class="src-domain"><a href="https://dosweb.dos.gov.jo/DataBank/Policy/Policy_en.pdf" rel="noopener"><bdi dir="ltr">dosweb.dos.gov.jo</bdi></a></span></span></li>
+    <li><span class="src-no">[13]</span><span><bdi dir="ltr">UN Comtrade</bdi>، واجهة معاينة مجانية بلا مفتاح، استعلام 2024 للجيران الأربعة مع سوريا (شريك 760) رجّع 8 سجلات قيمة بضائع بكل وسائل النقل مجمعة؛ شروطها تمنع إعادة التوزيع متل ما هي وتسمح بجداول قليلة منسوبة:<span class="src-domain"><a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=792,422,368,400&amp;period=2024&amp;partnerCode=760&amp;cmdCode=TOTAL&amp;flowCode=X,M" rel="noopener"><bdi dir="ltr">comtradeapi.un.org</bdi></a></span></span></li>
+    <li><span class="src-no">[14]</span><span>المنظمة الدولية للهجرة، رصد التنقل الطارئ ومراقبة عبر الحدود، الجولة 7، 20 نيسان 2026، جدول 1: حركات داخلة من لبنان عند جديدة يابوس وجوسيه والعريضة، 2 آذار – 20 نيسان 2026، بتحذير إنها ملاحظات استرشادية جزئية؛ ترخيص <bdi dir="ltr">CC BY-NC-ND 3.0 IGO</bdi>، اقتباس وربط بس:<span class="src-domain"><a href="https://staging.daleel-madani.org/sites/default/files/mg/inline/dtm_syria_emergency_mobility_tracking_fmr_apr20.pdf" rel="noopener"><bdi dir="ltr">dtm.iom.int/syria</bdi></a></span></span></li>
+    <li><span class="src-no">[15]</span><span>مكتب تنسيق الشؤون الإنسانية، نشرة نقل الأمم المتحدة عبر الحدود 2014–2025 على <bdi dir="ltr">ReliefWeb</bdi>، نُشرت 30 نيسان 2026: 65,079 شاحنة مساعدات أممية من تموز 2014 لنهاية 2025، والعمليات انتهت 31 كانون الأول 2025؛ اقتباس منسوب وربط بس لعدم ثبوت نص ترخيص الوثيقة عنا:<span class="src-domain"><a href="https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-united-nations-cross-border-transshipments-2014-2025-factsheet" rel="noopener"><bdi dir="ltr">reliefweb.int</bdi></a></span></span></li>
   </ol>
   <h3>شو تغيّر بالصفحة</h3>
   <div class="table-scroll">
@@ -790,6 +900,7 @@ footer a[href="docs/methodology.md"]{white-space:nowrap}
     <caption>تغييرات هالصفحة <span class="cap-note">— الأحدث أولاً</span></caption>
     <thead><tr><th scope="col">التاريخ</th><th scope="col">شو صار</th></tr></thead>
     <tbody>
+      <tr><td>2 كانون الثاني 2027</td><td>ضفنا قسم 5 «شهود من برا الهيئة» بتلات لوحات منفصلة بصرياً وكل وحدة بتعريفها وفترتها وترخيصها: قيمة بضائع (الأردن أول 8 شهور 2026 أرقاماً أولية، والجيران الأربعة بسنة 2024 من <bdi dir="ltr">UN Comtrade</bdi> بجدول صغير منسوب)، وحركات أشخاص داخلة من لبنان اقتباساً منسوباً من جولة المنظمة الدولية للهجرة 7 بتحذيرها الاسترشادي، وشاحنات مساعدات أممية 2014–2025 سياقاً تاريخياً مغلقاً. ما في جمع عبر تعريفات أو فترات، ولا نسبة مرآة، ولا طرح جولات، ولا تحويل قيمة لشاحنات. ترقّمت الأقسام اللي بعدها، وضفنا ملف <bdi dir="ltr">data/witnesses.csv</bdi> لسجلات القيمة بس؛ أرقام الاقتباس ما دخلت ملف بياناتنا. ما تغيّر أي رقم قديم منشور.</td></tr>
       <tr><td>27 كانون الأول 2026</td><td>صلحنا تسميات المصادر وتواريخها وتسمية مصدر إحداثيتين، وميّزنا مين صاحب الرقم ومين الناقل عنه، ووضّحنا إن نسبة أرقام فيديو الهيئة لنصف 2026 الأول استنتاج منا، ونقلنا استشهاد رقم الـ30 شاحنة باليوم من [8] لـ[5] لأنه مو موجود برابط [8]، ورتبنا سطر التذييل. ما تغيّر أي رقم منشور.</td></tr>
       <tr><td>26 كانون الأول 2026</td><td>سجلنا هون إصلاحات انعملت بهاليوم وكانت ناقصة من هالجدول: رابط فيديو الهيئة لأرقام نصف 2026 الأول، وتاريخ ومصدر تقرير العامين، والتمييز بين الهيئة والمواقع الناقلة عنها، وتوضيح إن ما في سلسلة شهرية منتظمة. ما تغيّر أي رقم منشور.</td></tr>
       <tr><td>25 كانون الأول 2026</td><td>أعدنا كتابة نصوص الصفحة والـREADME والمنهجية بصوت أوضح وأقرب للقارئ. ما تغيّر أي رقم ولا مصدر ولا فترة.</td></tr>
@@ -805,7 +916,7 @@ footer a[href="docs/methodology.md"]{white-space:nowrap}
 
 </main>
 <footer>
-  <p>مرصد الحركة النظامية عبر المعابر البرية السورية — من المنشور رسمياً بس. منحدّث كل ما طلع رقم رسمي جديد، ومنحتفظ بالنسخ القديمة عند أي تصحيح. البيانات اللي مع الصفحة: <a href="data/snapshots.csv">ملف البيانات (<bdi dir="ltr">snapshots.csv</bdi>)</a> · المنهجية: <a href="docs/methodology.md">وثيقة المنهجية (<bdi dir="ltr">methodology.md</bdi>)</a></p>
+  <p>مرصد الحركة النظامية عبر المعابر البرية السورية — من المنشور رسمياً بس. منحدّث كل ما طلع رقم رسمي جديد، ومنحتفظ بالنسخ القديمة عند أي تصحيح. البيانات اللي مع الصفحة: <a href="data/snapshots.csv">ملف البيانات (<bdi dir="ltr">snapshots.csv</bdi>)</a> · <a href="data/witnesses.csv">سجلات قيمة الشهود (<bdi dir="ltr">witnesses.csv</bdi>)</a> · المنهجية: <a href="docs/methodology.md">وثيقة المنهجية (<bdi dir="ltr">methodology.md</bdi>)</a></p>
 </footer>
 
 </div>
@@ -832,7 +943,7 @@ var CROSSINGS=[
   period:"كانون الثاني – حزيران 2026",what:"نحو <span class=\"num\">1,700,000</span> حركة عبور، متل ما نُشرت مدوَّرة ببيانات النصف الأول 2026. النقطة على الجانب السوري؛ مركز المصنع اللبناني بعيد كيلومترات لجهة الغرب.",
   coordSrc:"تقييم القدرة اللوجستية الرقمية (سوريا، الجانب السوري)",coordUrl:"https://lca.logcluster.org/print-preview/6753",conf:"متوسطة",quality:"مدوَّر متل ما نُشر",qclass:"round",numLabel:"مصدر الرقم [3] — نصف 2026 الأول (مستنتج، انظر [3])",numUrl:"https://www.facebook.com/reel/1337248288395556/"},
  {id:"naseeb",name:"نصيب",border:"حدود الأردن — يقابله جابر",lat:32.52861,lon:36.20083,dir:"e",hasData:true,row:"row-naseeb",
-  period:"كانون الثاني – أيار 2026",what:"<span class=\"num\">50,272</span> شاحنة رايح وجاي عند الجانب السوري: داخلة <span class=\"num\">18,374</span> وخارجة <span class=\"num\">31,898</span>. ومرآة جابر الأردنية بتعدّ نحو أربعة أضعاف المعدل اليومي — فجوة مو محسومة بالقسم 5.",
+  period:"كانون الثاني – أيار 2026",what:"<span class=\"num\">50,272</span> شاحنة رايح وجاي عند الجانب السوري: داخلة <span class=\"num\">18,374</span> وخارجة <span class=\"num\">31,898</span>. ومرآة جابر الأردنية بتعدّ نحو أربعة أضعاف المعدل اليومي — فجوة مو محسومة بالقسم 6.",
   coordSrc:"ويكيبيديا",coordUrl:"https://en.wikipedia.org/wiki/Nasib_Border_Crossing",conf:"متوسطة-عالية",quality:"دقيق متل ما نُشر",qclass:"exact",numLabel:"مصدر الرقم [7] — رقم نصيب (الرابط ما بيبين الرقم، انظر [7])",numUrl:"https://khabr.news/article/alardn-yaazz-gahzy-maabr-gabr-lastkbal-alshahnat-mn-sorya-3It3D"},
  {id:"tanf",name:"التنف",border:"حدود العراق — يقابله الوليد",lat:33.44382,lon:38.83319,dir:"n",hasData:true,row:"row-tanf",
   period:"من إعادة الفتح (31 آذار/مطلع نيسان 2026؛ التاريخ الدقيق مو مستقر بين المصادر) لآخر تشرين الأول 2026",what:"أكتر من <span class=\"num\">153,000</span> شاحنة بالمجموع: ترانزيت نحو <span class=\"num\">126,000</span> منها صهاريج نفط <span class=\"num\">123,678</span>، واستيراد نحو <span class=\"num\">22,000</span>، وتصدير نحو <span class=\"num\">5,300</span>.",
